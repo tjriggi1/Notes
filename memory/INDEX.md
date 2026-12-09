@@ -18,3 +18,4 @@
 | Q5 | Finance | 2026-11-02 | Balance Sheet Identity and Cash Cycles | NWC + fixed assets = LT debt + equity, solving for cash; operating cycle = inventory + receivable periods; cash cycle = operating cycle - payable period. |
 | Q5 | Project Mangment | 2026-11-02 | Project Problem Detection and Performance Measurement | Five-step problem resolution, why measure performance, lagging vs. leading KPIs, velocity, lead vs. cycle time, dashboards. |
 | Q5 | Project Mangment | 2026-11-09 | Business Analyst Role and Skills | Business analyst activities from enterprise analysis and feasibility to requirements and defining a solution; ten key skills. |
+| Q6 | Finance 2 | 2026-12-08 | Relevant Cash Flows in Capital Budgeting | Incremental cash flows in three stages (initial, operating, terminal) with their adjustments; stand-alone principle; synergy added, erosion subtracted. |
